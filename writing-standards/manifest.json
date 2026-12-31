@@ -1,0 +1,33 @@
+{
+  "name": "writing-standards",
+  "release": "v2.0.0_20261230",
+  "version": "2.0.0",
+  "zh_language_version": "v03",
+  "en_dialect_default": "en-US",
+  "files": {
+    "lexicons/en_patterns.json": "7fe2cd3172d27b6e1e455e7381fc0fd8ffb3a21d1d93ce4428e717ec11e39503",
+    "lexicons/zh_patterns.json": "e5c3ff543a1f87396421fbc2a109c9780cb00d8dce9915c136b615fee4d8edb0",
+    "references/BILINGUAL_PARITY.md": "0a23ca2c0e498a4a06c7f9161cd93327bc7ee8ecebfc2c3029a59c9b35c0922f",
+    "references/CORE_EVIDENCE.md": "bdcc13c4fc7b323a68454a83905067ccc08b9dc1e43f608189df0f2db5d506b3",
+    "references/CORE_STRUCTURE.md": "263329ef16abbcf4f2f3935172628553cd8235630bc3cbd26fb197d5f37cebd9",
+    "references/GENRE_ACADEMIC.md": "724e334e3cd00c52766c1ad13d0bc32c9355c18049ba68d363be129fcffe4020",
+    "references/GENRE_CORRESPONDENCE.md": "d5791656d7cfcd2f94dc4ddac2e5882bbc5e8abb8838030aa95c030725821f27",
+    "references/GENRE_REPORT.md": "eb6b0b650af35a4233839be60a4531acb2d8a42405ffe81e6808dfc84f904517",
+    "references/GENRE_TENDER.md": "0f47783f2a31aad9b07345bcd88f2619d5407fd140516ec42ecbdf35167b0823",
+    "references/LANG_EN.md": "d416e97c6f04c34c0ffa8aa29d46a6e79f3c733a6c2dd41540109339d62b3b39",
+    "references/LANG_ZH.md": "ce84d9a3955366d65b1237f70063a26ab16235b5de3318de5ec6011e6416ee4f",
+    "scripts/writing-lint.ps1": "11e483c9e27a93281f40b94626a053325415334e13e84c2c770748239f4ff015",
+    "scripts/writing_lint.py": "6ce169ea5b61440dd5397a6a64084028a418c3b71722dd46d718c67cc5d33537",
+    "SKILL.md": "78781e49ab5235245564a8d8efece3d2705cf24dbfd998b47dbd50df19fbec75",
+    "tests/evals/01_tender_orphan_and_claims.md": "bc75184de78e43f88dab873e894e17fba10f4189684dc9745025960f4125b99a",
+    "tests/evals/02_academic_en_deai_invariants.md": "69f44a073bda97535b87fcd964dca045dc4126c56934c10b30fedc6a207e32fa",
+    "tests/evals/03_bilingual_normative_verbs.md": "e1460d59b83e1638bdf9b92a13bda20175a0823a759b72416f4c54d3ecb8b2f3",
+    "tests/evals/README.md": "a6cef2a1805115c01ef2713d246f2540a3822300b1df3289a860921d55c17b7b",
+    "tests/fixtures/bad_en_paper.md": "9eb9cd182f57b9e0c5e347831807e0c1af34bedb7b4b48279223739fe8d41fda",
+    "tests/fixtures/bad_tender_orphan.md": "db5d1fa7002ad162be3500658ebee7c50e208c9fa0e6f8ad9662b0a87af903a8",
+    "tests/fixtures/diff_after_drift.md": "0751af17ad9043029168b7868891aeaad57ea7a6d844478d644b1c3caa546e59",
+    "tests/fixtures/diff_before.md": "ad9e0638c1421b44e603db2d7fc4392b948ae9674389af5a4e2f9a68e20644bd",
+    "tests/fixtures/good_bilingual_report.md": "29acda10b8ae96053a6cfbffb9d700eeae2de3378a5ebc844f95749519f40855",
+    "tests/test_writing_lint.py": "e38b4627afc404eac2e63d68de517cc1dcf334f12246cecbcc30c9f8db8a844b"
+  }
+}

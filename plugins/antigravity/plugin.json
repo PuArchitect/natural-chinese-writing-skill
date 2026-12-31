@@ -1,0 +1,12 @@
+{
+  "name": "writing-standards",
+  "displayName": "Bilingual Scientific & Natural Writing Standards",
+  "version": "2.0.0",
+  "description": "CN/EN scientific, tender, consulting, correspondence, and bilingual writing standards v2.0.0 with structural, evidence-invariant, and anti-AI-tell linting.",
+  "author": {
+    "name": "PuArchitect",
+    "url": "https://github.com/PuArchitect"
+  },
+  "homepage": "https://github.com/PuArchitect/natural-chinese-writing-skill",
+  "repository": "https://github.com/PuArchitect/natural-chinese-writing-skill"
+}

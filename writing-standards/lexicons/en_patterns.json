@@ -1,0 +1,111 @@
+{
+  "ai_tell_words": [
+    "delve",
+    "delves",
+    "delving",
+    "tapestry",
+    "pivotal",
+    "holistic",
+    "seamless",
+    "seamlessly",
+    "paradigm shift",
+    "game-changer",
+    "beacon",
+    "testament to",
+    "underscore",
+    "underscores",
+    "foster",
+    "fosters",
+    "empower",
+    "empowers",
+    "leverage",
+    "leveraging",
+    "robust",
+    "comprehensive",
+    "landscape"
+  ],
+  "domain_exceptions": [
+    "landscape architecture",
+    "landscape design",
+    "urban landscape",
+    "robust regression",
+    "robust optimization",
+    "robust design",
+    "comprehensive plan"
+  ],
+  "nominalizations": {
+    "conduct an evaluation of": "evaluate",
+    "make a determination": "determine",
+    "perform an analysis of": "analyze",
+    "carry out an investigation": "investigate",
+    "provide an explanation": "explain",
+    "take into consideration": "consider",
+    "utilize": "use"
+  },
+  "metadiscourse_openers": [
+    "it is worth noting that",
+    "it is important to note that",
+    "in this section, we will",
+    "interestingly,",
+    "needless to say"
+  ],
+  "negative_parallelism_regexes": [
+    "\\bnot (?:just|only|merely) [^.,;\\n]{1,45},? but (?:also )?"
+  ],
+  "copula_avoidance": [
+    "serves as",
+    "stands as",
+    "acts as a testament"
+  ],
+  "vague_attributions": [
+    "studies show",
+    "experts agree",
+    "it is widely known",
+    "observers note",
+    "research suggests"
+  ],
+  "us_uk_pairs": [
+    ["analyze", "analyse"],
+    ["optimize", "optimise"],
+    ["modeling", "modelling"],
+    ["color", "colour"],
+    ["center", "centre"],
+    ["program", "programme"],
+    ["standardize", "standardise"],
+    ["prioritize", "prioritise"],
+    ["minimize", "minimise"],
+    ["maximize", "maximise"],
+    ["behavior", "behaviour"],
+    ["labor", "labour"],
+    ["favor", "favour"],
+    ["organize", "organise"],
+    ["recognize", "recognise"],
+    ["utilize", "utilise"],
+    ["summarize", "summarise"],
+    ["finalize", "finalise"],
+    ["catalog", "catalogue"],
+    ["defense", "defence"],
+    ["license", "licence"],
+    ["practice", "practise"],
+    ["gray", "grey"],
+    ["meter", "metre"],
+    ["liter", "litre"]
+  ],
+  "modal_invariants": [
+    "shall",
+    "shall not",
+    "must",
+    "must not",
+    "should",
+    "should not",
+    "may",
+    "might",
+    "can",
+    "cannot rule out",
+    "suggests",
+    "indicates",
+    "demonstrates",
+    "proves",
+    "approximately"
+  ]
+}
